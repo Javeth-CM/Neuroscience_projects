@@ -1,0 +1,1 @@
+This folder contains the ipynb file for the mini project one, as well as the data for question 2.
